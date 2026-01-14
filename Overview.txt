@@ -1,0 +1,54 @@
+            DAY 1 – Idea & Setup
+• Finalized the idea of a virtual teaching board using a colored pen
+• Installed OpenCV, NumPy, and Tesseract OCR
+• Tested webcam input and live video streaming
+• Studied HSV color space for color detection
+
+---
+
+            DAY 2 – Color Detection & Tracking
+• Converted video frames from BGR to HSV
+• Applied HSV range masking for pen detection
+• Used erosion and dilation to remove noise
+• Detected pen contour and extracted pen tip position
+
+---
+
+            DAY 3 – Virtual Drawing Implementation
+• Created a virtual canvas for drawing
+• Connected pen positions using continuous lines
+• Added distance limit to avoid jumpy strokes
+• Overlayed drawing canvas on live video
+
+---
+
+            DAY 4 – Controls & Drawing Features
+• Added pause and resume drawing control
+• Implemented clear screen functionality
+• Enabled color switching for drawing
+• Improved drawing smoothness and stability
+
+---
+
+            DAY 5 – Text Writing Mode
+• Added separate canvas for text writing
+• Implemented drawing mode and text mode switching
+• Used white strokes for better OCR accuracy
+• Displayed text board separately
+
+---
+
+            DAY 6 – OCR Integration
+• Converted text canvas to grayscale
+• Applied binary thresholding for OCR
+• Integrated Tesseract OCR engine
+• Displayed recognized text on screen
+
+---
+
+            DAY 7 – Testing & Optimization
+• Tuned contour area limits for accuracy
+• Tested under different lighting conditions
+• Verified all keyboard controls
+• Finalized a stable virtual teaching board
+
